@@ -1,0 +1,9 @@
+# kwok-mobile-host bundle patch (DeepSeek Harness desktop 0.2.2-rc.1, Cordis).
+# Format confirmed by the 2026-12-16 read-only check on World:
+#   - a bundle declares "dsh": { "bundle": { "patch": "./cordis.patch.yml" } } in package.json
+#   - plugin entries are added with "- insert:" and { id, name: <package name> }
+#   - a top-level "- id:" only overrides an existing entry, so it is NOT used here
+# Source only. Not installed on World, not loaded in DSH.
+- insert:
+    - id: kwok-mobile-host
+      name: kwok-mobile-host

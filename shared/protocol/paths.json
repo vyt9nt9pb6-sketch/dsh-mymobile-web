@@ -1,0 +1,123 @@
+{
+  "protocol": "kwok-mobile/1",
+  "prefix": "/kwok-mobile/v1",
+  "publicBase": "",
+  "defaultLoopbackBind": "127.0.0.1",
+  "defaultLoopbackPort": 38481,
+  "note": "Draft paths. Do not put device credentials in URLs.",
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/kwok-mobile/v1/hello",
+      "auth": false
+    },
+    {
+      "method": "POST",
+      "path": "/kwok-mobile/v1/pair",
+      "auth": "pairingTicket"
+    },
+    {
+      "method": "GET",
+      "path": "/kwok-mobile/v1/endpoints",
+      "auth": "device"
+    },
+    {
+      "method": "POST",
+      "path": "/kwok-mobile/v1/devices/self/revoke",
+      "auth": "device"
+    },
+    {
+      "method": "GET",
+      "path": "/kwok-mobile/v1/sessions",
+      "auth": "device"
+    },
+    {
+      "method": "POST",
+      "path": "/kwok-mobile/v1/sessions",
+      "auth": "device"
+    },
+    {
+      "method": "GET",
+      "path": "/kwok-mobile/v1/sessions/:sessionId/history",
+      "auth": "device"
+    },
+    {
+      "method": "POST",
+      "path": "/kwok-mobile/v1/sessions/:sessionId/messages",
+      "auth": "device"
+    },
+    {
+      "method": "POST",
+      "path": "/kwok-mobile/v1/sessions/:sessionId/stop",
+      "auth": "device"
+    },
+    {
+      "method": "POST",
+      "path": "/kwok-mobile/v1/sessions/:sessionId/model",
+      "auth": "device"
+    },
+    {
+      "method": "POST",
+      "path": "/kwok-mobile/v1/approvals/:approvalId/respond",
+      "auth": "device"
+    },
+    {
+      "method": "POST",
+      "path": "/kwok-mobile/v1/questions/:questionId/respond",
+      "auth": "device"
+    },
+    {
+      "method": "POST",
+      "path": "/kwok-mobile/v1/uploads",
+      "auth": "device"
+    },
+    {
+      "method": "PUT",
+      "path": "/kwok-mobile/v1/uploads/:uploadId/chunks/:index",
+      "auth": "device"
+    },
+    {
+      "method": "POST",
+      "path": "/kwok-mobile/v1/uploads/:uploadId/finish",
+      "auth": "device"
+    },
+    {
+      "method": "DELETE",
+      "path": "/kwok-mobile/v1/uploads/:uploadId",
+      "auth": "device"
+    },
+    {
+      "method": "GET",
+      "path": "/kwok-mobile/v1/models",
+      "auth": "device"
+    },
+    {
+      "method": "GET",
+      "path": "/kwok-mobile/v1/commands",
+      "auth": "device"
+    },
+    {
+      "method": "GET",
+      "path": "/kwok-mobile/v1/plugins",
+      "auth": "device"
+    },
+    {
+      "method": "GET",
+      "path": "/kwok-mobile/v1/plugins/:pluginId/capabilities",
+      "auth": "device"
+    },
+    {
+      "method": "GET",
+      "path": "/kwok-mobile/v1/events",
+      "auth": "device",
+      "transport": "websocket"
+    },
+    {
+      "method": "GET",
+      "path": "/kwok-mobile/v1/ui",
+      "auth": "device",
+      "status": "path-undecided",
+      "note": "Frontend bundle for desktop-identical layout. Not obtained. Do not invent UI."
+    }
+  ]
+}
