@@ -1,0 +1,46 @@
+# Build output
+build/
+.build/
+DerivedData/
+out/
+dist/
+*.ipa
+*.apk
+*.aab
+*.exe
+*.dll
+*.zip
+
+# Android / Gradle
+.gradle/
+.kotlin/
+local.properties
+*.iml
+.idea/
+
+# Node
+node_modules/
+
+# Secrets and runtime state (never commit)
+.env
+.env.*
+PAIRING.txt
+PAIRING*.tmp
+*.legacy-ticket.json
+state.json
+upstream-candidates.json
+*.pid
+*.pem
+*.key
+*.json.credentials
+credentials.json
+cloudflared*.json
+
+# Logs and diagnostics
+*.log
+logs/
+*.png.tmp
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,76 @@
+{
+  "bad-request": {
+    "http": 400,
+    "retryable": false
+  },
+  "protocol-unsupported": {
+    "http": 400,
+    "retryable": false
+  },
+  "unauthorized": {
+    "http": 401,
+    "retryable": false
+  },
+  "device-revoked": {
+    "http": 401,
+    "retryable": false
+  },
+  "pairing-invalid": {
+    "http": 401,
+    "retryable": false
+  },
+  "forbidden": {
+    "http": 403,
+    "retryable": false
+  },
+  "session-not-found": {
+    "http": 404,
+    "retryable": false
+  },
+  "session-busy": {
+    "http": 409,
+    "retryable": true
+  },
+  "duplicate-request": {
+    "http": 409,
+    "retryable": false
+  },
+  "approval-not-pending": {
+    "http": 409,
+    "retryable": false
+  },
+  "upload-offset-mismatch": {
+    "http": 409,
+    "retryable": true
+  },
+  "upload-too-large": {
+    "http": 413,
+    "retryable": false
+  },
+  "model-unavailable": {
+    "http": 422,
+    "retryable": false
+  },
+  "rate-limited": {
+    "http": 429,
+    "retryable": true
+  },
+  "host-unavailable": {
+    "http": 503,
+    "retryable": true
+  },
+  "internal": {
+    "http": 500,
+    "retryable": true
+  },
+  "frontend-unavailable": {
+    "http": 501,
+    "retryable": false,
+    "note": "UI bundle not obtained yet"
+  },
+  "host-bridge-unwired": {
+    "http": 501,
+    "retryable": false,
+    "note": "DSH host bridge needs World read-only check"
+  }
+}

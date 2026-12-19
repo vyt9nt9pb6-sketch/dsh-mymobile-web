@@ -1,0 +1,55 @@
+{
+  "$comment": "Draft QR payload after base64url decode. No long-lived credentials.",
+  "type": "object",
+  "required": [
+    "protocol",
+    "instanceId",
+    "pairingTicket",
+    "expiresAt",
+    "endpoints"
+  ],
+  "properties": {
+    "protocol": {
+      "const": "kwok-mobile/1"
+    },
+    "instanceId": {
+      "type": "string",
+      "minLength": 8
+    },
+    "instanceName": {
+      "type": "string"
+    },
+    "pairingTicket": {
+      "type": "string",
+      "minLength": 32
+    },
+    "expiresAt": {
+      "type": "number"
+    },
+    "endpoints": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "url"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "lan",
+              "public"
+            ]
+          },
+          "url": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

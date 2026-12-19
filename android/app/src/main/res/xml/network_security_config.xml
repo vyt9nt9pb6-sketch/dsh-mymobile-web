@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cleartext only for private LAN probes; public uses HTTPS. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">10.0.0.0</domain>
+        <!-- Android domain tags are hostnames; LAN IPs handled via cleartext for RFC1918 in debug builds.
+             Production should prefer HTTPS LAN or trusted reverse proxy. -->
+    </domain-config>
+</network-security-config>
